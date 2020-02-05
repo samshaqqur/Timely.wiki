@@ -1,4 +1,11 @@
 Welcome to the Timely wiki!
 
 Preview of the application:
-!https://drive.google.com/file/d/1P91guqDbyjvrQlGvJXfKTpGOCQBTRtAX/view?usp=sharing(a)!
+"Login & SignUp":https://drive.google.com/file/d/1P91guqDbyjvrQlGvJXfKTpGOCQBTRtAX/view?usp=sharing
+
+"Edit Information":https://drive.google.com/file/d/1KhnQXBtoiRTMMjnnq6zCtrhziTSR3nj5/view?usp=sharing
+
+"Reserve":https://drive.google.com/file/d/1wru-IKnAghu474XJdeLxuTq_DQJ8UWr6/view?usp=sharing
+
+"Features":https://drive.google.com/file/d/1Y0HimaNIc9-YrJ_JErCzg6Rys7xh9479/view?usp=sharing
+
